@@ -1,0 +1,39 @@
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+
+# Editores e IDEs
+.vscode/
+.idea/
+
+# Neo4j - arquivos locais do banco de dados
+data/
+logs/
+plugins/
+run/
+transactions/
+*.dump
+*.backup
+*.lock
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.log
+*.bak
+
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+
+# Arquivos compactados
+*.zip
+*.rar
+*.7z
